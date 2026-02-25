@@ -1,0 +1,24 @@
+﻿{
+
+  "npcs": [
+
+    {
+      "name": "Barbarian",
+      "story": [
+        "It’s not everyday someone comes through that gate.",
+        "You must go see the mage, he is doing… something, past that bridge over there."
+      ]
+    },
+    {
+      "name": "Mage",
+      "story": [
+        "Who are you?",
+        "You are not part of my entourage. How did you get here?",
+        "You… You came through that gate? Impossible. It’s been unusable for ages!",
+        "You must be here to steal my research!",
+        "Seize him!"
+      ]
+    }
+  ]
+
+}
